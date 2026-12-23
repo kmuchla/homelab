@@ -14,11 +14,7 @@
   - Wi-Fi (Deco / AX1800)
   - Smart gniazdka, czujniki, oświetlenie
 
-## 3. Przykładowa integracja Docker Compose
-
-_(opcjonalnie — jeśli będziesz chciał, mogę wygenerować)_
-
-## 4. Dostęp przez VPN
+## 3. Dostęp przez VPN
 
 Przez OpenVPN → dostęp z:
 
@@ -26,7 +22,7 @@ Przez OpenVPN → dostęp z:
 - Lokalizacji A
 - zdalnie przez VPS
 
-## 5. Backup
+## 4. Backup
 
 - snapshoty HA
 - backupy Synology (opcjonalnie)
